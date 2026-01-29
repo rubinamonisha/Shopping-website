@@ -1,4 +1,4 @@
-# ShopHub - Next.js Shopping Website
+# CartNotch - Next.js E-Commerce Platform
 
 A fully functional e-commerce website built with Next.js, featuring product catalog, shopping cart, and checkout.
 

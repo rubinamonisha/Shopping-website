@@ -9,7 +9,7 @@ export default function Header() {
         <header className="header">
             <div className="header-container">
                 <Link href="/" className="logo">
-                    🛍️ ShopHub
+                    🛍️ CartNotch
                 </Link>
                 <nav className="nav">
                     <Link href="/products">Products</Link>

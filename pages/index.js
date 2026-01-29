@@ -12,7 +12,7 @@ export default function Home() {
             <main>
                 <section className="hero">
                     <div className="hero-content">
-                        <h1>Welcome to ShopHub</h1>
+                        <h1>Welcome to CartNotch</h1>
                         <p>Your one-stop shop for quality electronics and accessories</p>
                         <Link href="/products" className="btn-primary hero-btn">
                             Shop Now
