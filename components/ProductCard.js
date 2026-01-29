@@ -8,7 +8,7 @@ export default function ProductCard({ product }) {
         <div className="product-card">
             <div className="product-image">
                 <img
-                    src={`https://picsum.photos/300/200?random=${product.id}`}
+                    src={product.image}
                     alt={product.name}
                     className="product-img"
                 />

@@ -40,7 +40,7 @@ export default function ProductDetail() {
                 <div className="product-detail">
                     <div className="product-image-large">
                         <img
-                            src={`https://picsum.photos/500/400?random=${product.id}`}
+                            src={product.image}
                             alt={product.name}
                             className="product-img-large"
                         />
