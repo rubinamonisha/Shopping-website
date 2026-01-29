@@ -83,7 +83,7 @@ export default function Cart() {
                         {cart.map((item) => (
                             <div key={item.id} className="cart-item">
                                 <div className="item-image">
-                                    <div className="image-placeholder-sm">{item.name.charAt(0)}</div>
+                                    <img src={item.image} alt={item.name} className="cart-item-image" />
                                 </div>
 
                                 <div className="item-details">
